@@ -24,6 +24,7 @@ final class IconSet extends Model
             'composer' => 'blade-ui-kit/blade-heroicons',
             'ignore_rule' => '/^(?:o|s)-/',
             'outline_rule' => '/^o-/',
+            'shadow_rule' => null,
         ],
         [
             'id' => 2,
@@ -32,6 +33,7 @@ final class IconSet extends Model
             'composer' => 'blade-ui-kit/blade-zondicons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 3,
@@ -40,6 +42,7 @@ final class IconSet extends Model
             'composer' => 'davidhsianturi/blade-bootstrap-icons',
             'ignore_rule' => '/-fill$/',
             'outline_rule' => '/.*(?<!-fill)$/',
+            'shadow_rule' => null,
         ],
         [
             'id' => 4,
@@ -48,6 +51,7 @@ final class IconSet extends Model
             'composer' => 'khatabwedaa/blade-css-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 5,
@@ -56,6 +60,7 @@ final class IconSet extends Model
             'composer' => 'hasnayeen/blade-eva-icons',
             'ignore_rule' => '/-outline$/',
             'outline_rule' => '/-outline$/',
+            'shadow_rule' => null,
         ],
         [
             'id' => 6,
@@ -64,6 +69,7 @@ final class IconSet extends Model
             'composer' => 'brunocfalcao/blade-feather-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 7,
@@ -72,6 +78,7 @@ final class IconSet extends Model
             'composer' => 'owenvoke/blade-fontawesome',
             'ignore_rule' => null, //fab
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 8,
@@ -80,6 +87,7 @@ final class IconSet extends Model
             'composer' => 'owenvoke/blade-fontawesome',
             'ignore_rule' => null, //far
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 9,
@@ -88,6 +96,7 @@ final class IconSet extends Model
             'composer' => 'owenvoke/blade-fontawesome',
             'ignore_rule' => null, //fas
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         // [
         //     'id' => 10,
@@ -104,6 +113,7 @@ final class IconSet extends Model
             'composer' => 'faisal50x/blade-ionicons',
             'ignore_rule' => '/-(?:outline|sharp)$/',
             'outline_rule' => '/-outline$/',
+            'shadow_rule' => null,
         ],
         [
             'id' => 13,
@@ -112,6 +122,7 @@ final class IconSet extends Model
             'composer' => 'andreiio/blade-remix-icon',
             'ignore_rule' => '/-(?:line|fill)$/',
             'outline_rule' => '/-line$/',
+            'shadow_rule' => null,
         ],
         [
             'id' => 14,
@@ -120,6 +131,7 @@ final class IconSet extends Model
             'composer' => 'secondnetwork/blade-tabler-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 15,
@@ -128,6 +140,7 @@ final class IconSet extends Model
             'composer' => 'owenvoke/blade-entypo',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 16,
@@ -136,6 +149,7 @@ final class IconSet extends Model
             'composer' => 'mallardduck/blade-boxicons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 17,
@@ -144,6 +158,7 @@ final class IconSet extends Model
             'composer' => 'mallardduck/blade-boxicons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 18,
@@ -152,6 +167,7 @@ final class IconSet extends Model
             'composer' => 'mallardduck/blade-boxicons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 19,
@@ -160,6 +176,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-simple-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 20,
@@ -168,6 +185,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-google-material-design-icons',
             'ignore_rule' => null,
             'outline_rule' => '/-o$/',
+            'shadow_rule' => null,
         ],
         [
             'id' => 21,
@@ -176,6 +194,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-codicons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 22,
@@ -184,6 +203,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-cryptocurrency-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 23,
@@ -192,6 +212,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-eos-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 24,
@@ -200,6 +221,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-evil-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 25,
@@ -208,6 +230,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-file-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 26,
@@ -216,6 +239,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-fontaudio',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 27,
@@ -224,6 +248,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-weather-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 28,
@@ -232,6 +257,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-vaadin-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 29,
@@ -240,6 +266,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-unicons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 30,
@@ -248,6 +275,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-typicons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 31,
@@ -256,6 +284,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-teeny-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 32,
@@ -264,6 +293,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-system-uicons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 33,
@@ -272,6 +302,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-rpg-awesome-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 34,
@@ -280,6 +311,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-radix-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 35,
@@ -288,6 +320,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-pixelarticons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 36,
@@ -296,6 +329,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-phosphor-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 37,
@@ -304,6 +338,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-microns',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 38,
@@ -312,6 +347,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-jam-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 39,
@@ -320,6 +356,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-ikonate',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 40,
@@ -328,6 +365,7 @@ final class IconSet extends Model
             'composer' => 'andreiio/blade-iconoir',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 41,
@@ -336,6 +374,7 @@ final class IconSet extends Model
             'composer' => 'itsmalikjones/blade-iconic',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 42,
@@ -344,6 +383,7 @@ final class IconSet extends Model
             'composer' => 'nerdroid23/blade-icomoon',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 43,
@@ -352,6 +392,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-fluentui-system-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 44,
@@ -360,6 +401,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-forkawesome',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 45,
@@ -368,6 +410,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-line-awesome-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 46,
@@ -376,6 +419,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-clarity-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 47,
@@ -384,6 +428,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-iconpark',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 48,
@@ -392,6 +437,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-ant-design-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 49,
@@ -400,6 +446,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-majestic-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 50,
@@ -408,6 +455,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-akar-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 51,
@@ -416,6 +464,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-fontisto-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 52,
@@ -424,6 +473,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-bytesize-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 53,
@@ -432,6 +482,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-coolicons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 54,
@@ -440,6 +491,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-simple-line-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 55,
@@ -448,6 +500,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-mono-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 56,
@@ -456,6 +509,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-govicons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 57,
@@ -464,6 +518,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-uiw-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 58,
@@ -472,6 +527,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-pepicons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 59,
@@ -480,6 +536,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-game-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 61,
@@ -488,6 +545,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-carbon-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 62,
@@ -496,6 +554,7 @@ final class IconSet extends Model
             'composer' => 'troccoli/blade-health-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 63,
@@ -504,6 +563,7 @@ final class IconSet extends Model
             'composer' => 'mallardduck/blade-lucide-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 64,
@@ -512,6 +572,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-grommet-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 65,
@@ -520,6 +581,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-elusive-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 66,
@@ -528,6 +590,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-maki-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 67,
@@ -536,6 +599,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-academicons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 68,
@@ -544,6 +608,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-emblemicons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 69,
@@ -552,6 +617,7 @@ final class IconSet extends Model
             'composer' => 'eduard9969/blade-polaris-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 70,
@@ -560,6 +626,7 @@ final class IconSet extends Model
             'composer' => 'saade/blade-iconsax',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 71,
@@ -568,6 +635,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-devicons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 72,
@@ -576,6 +644,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/prime-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 73,
@@ -584,6 +653,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/gala-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 74,
@@ -592,6 +662,7 @@ final class IconSet extends Model
             'composer' => 'mckenziearts/blade-untitledui-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 75,
@@ -600,6 +671,7 @@ final class IconSet extends Model
             'composer' => 'log1x/blade-filetype-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 76,
@@ -608,6 +680,7 @@ final class IconSet extends Model
             'composer' => 'postare/blade-mdi',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 77,
@@ -616,6 +689,7 @@ final class IconSet extends Model
             'composer' => 'themesberg/flowbite-blade-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 78,
@@ -624,6 +698,7 @@ final class IconSet extends Model
             'composer' => 'mckenziearts/blade-untitledui-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 79,
@@ -632,6 +707,7 @@ final class IconSet extends Model
             'composer' => 'mansoor/blade-lets-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 80,
@@ -640,6 +716,7 @@ final class IconSet extends Model
             'composer' => 'afatmustafa/blade-hugeicons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 81,
@@ -648,6 +725,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-gravity-ui-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 82,
@@ -656,6 +734,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-memory-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 83,
@@ -664,6 +743,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-element-plus-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 84,
@@ -672,7 +752,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-humbleicons',
             'ignore_rule' => null,
             'outline_rule' => null,
-
+            'shadow_rule' => null,
         ],
         [
             'id' => 85,
@@ -681,7 +761,7 @@ final class IconSet extends Model
             'composer' => 'codeat3/blade-solar-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
-
+            'shadow_rule' => null,
         ],
         [
             'id' => 86,
@@ -690,6 +770,7 @@ final class IconSet extends Model
             'composer' => 'johan-boshoff/blade-car-makes-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 87,
@@ -698,6 +779,7 @@ final class IconSet extends Model
             'composer' => 'maiden-voyage-software/blade-emojis',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => null,
         ],
         [
             'id' => 88,
@@ -706,6 +788,7 @@ final class IconSet extends Model
             'composer' => 'robertboes/blade-selfhst-icons',
             'ignore_rule' => null,
             'outline_rule' => null,
+            'shadow_rule' => '/-light$/',
         ],
     ];
 

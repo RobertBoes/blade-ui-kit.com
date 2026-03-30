@@ -66,6 +66,7 @@ final class ImportIcons extends Command
                         'name' => $set['prefix'].'-'.$icon,
                         'outlined' => $this->isOutlined($icon, $iconSet->outline_rule),
                         'keywords' => $this->keywords($icon, $iconSet->ignore_rule),
+                        'requires_shadow' => $this->requiresShadow($icon, $iconSet->shadow_rule ?? null),
                     ]);
                 }
             }
@@ -80,6 +81,15 @@ final class ImportIcons extends Command
     }
 
     private function isOutlined(string $string, ?string $rule): bool
+    {
+        if ($rule === null) {
+            return false;
+        }
+
+        return Str::of($string)->match($rule)->isNotEmpty();
+    }
+
+    private function requiresShadow(string $string, ?string $rule): bool
     {
         if ($rule === null) {
             return false;
