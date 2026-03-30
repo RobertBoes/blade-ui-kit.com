@@ -691,14 +691,22 @@ final class IconSet extends Model
             'ignore_rule' => null,
             'outline_rule' => null,
         ],
-	[
-	    'id' => 87,
-	    'name' => 'emojis',
-	    'repository' => 'https://github.com/MaidenVoyageSoftware/blade-emojis',
-	    'composer' => 'maiden-voyage-software/blade-emojis',
-	    'ignore_rule' => null,
-	    'outline_rule' => null,
-	],
+        [
+            'id' => 87,
+            'name' => 'emojis',
+            'repository' => 'https://github.com/MaidenVoyageSoftware/blade-emojis',
+            'composer' => 'maiden-voyage-software/blade-emojis',
+            'ignore_rule' => null,
+            'outline_rule' => null,
+        ],
+        [
+            'id' => 88,
+            'name' => 'selfhst-icons',
+            'repository' => 'https://github.com/RobertBoes/blade-selfhst-icons',
+            'composer' => 'robertboes/blade-selfhst-icons',
+            'ignore_rule' => null,
+            'outline_rule' => null,
+        ],
     ];
 
     public function name(): string
